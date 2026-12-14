@@ -1,66 +1,45 @@
-<!-- Palette matches saranshjain.dev: ink #0E0D0C · surface #171513 · cream #EDE6DA · amber #F2A65A · teal #6CC3B5 -->
+# Saransh Jain
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0E0D0C,55:3D2610,100:F2A65A&height=170&section=header&text=Saransh%20Jain&fontColor=EDE6DA&fontSize=56&fontAlignY=40&desc=Cloud%20%26%20Full-Stack%20Engineer&descAlignY=64&descSize=18&animation=fadeIn" alt="Saransh Jain — Cloud & Full-Stack Engineer" />
-</p>
+Cloud and backend engineer. I build self-hosted infrastructure in Go and web products in TypeScript.
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3200&pause=900&color=F2A65A&center=true&vCenter=true&width=560&lines=Currently+in+Taipei%2C+Taiwan+%C2%B7+UTC%2B8;Exchange+student+%40+NTU;Open+to+cloud+%26+SWE+roles" alt="Currently in Taipei, Taiwan (UTC+8) · Exchange student @ NTU · Open to cloud & SWE roles" />
-</p>
+I'm a final-year computer science student at Bennett University, India, on exchange at National Taiwan University in Taipei, graduating in 2027. Last summer I deployed a Proxmox VE virtualization environment for STQC, a directorate of India's Ministry of Electronics and IT. I also lead Google Developer Groups at Bennett, where I teach Google Cloud.
 
-<p align="center">
-  <a href="https://saranshjain.dev"><img src="https://img.shields.io/badge/Portfolio-saranshjain.dev-F2A65A?style=for-the-badge&labelColor=171513" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/saransh-jain-558276281/"><img src="https://img.shields.io/badge/LinkedIn-Connect-6CC3B5?style=for-the-badge&logo=linkedin&logoColor=6CC3B5&labelColor=171513" alt="LinkedIn" /></a>
-  <a href="mailto:saranshj647@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EDE6DA?style=for-the-badge&logo=gmail&logoColor=EDE6DA&labelColor=171513" alt="Email" /></a>
-  <a href="https://x.com/SaranshxJain"><img src="https://img.shields.io/badge/X-@SaranshxJain-EDE6DA?style=for-the-badge&logo=x&logoColor=EDE6DA&labelColor=171513" alt="X" /></a>
-</p>
+**Open to cloud, infrastructure and backend roles.** [saranshj647@gmail.com](mailto:saranshj647@gmail.com) · [LinkedIn](https://www.linkedin.com/in/saransh-jain-558276281/) · [saranshjain.dev](https://saranshjain.dev)
 
-<br />
+## Merged open source contributions
 
-## ✦ Projects
+- [**React**](https://github.com/react/react/pull/37009): stopped React DevTools from reconnecting in a loop, and burning CPU, on pages the browser was prerendering.
+- [**c-ares**](https://github.com/c-ares/c-ares/pull/1385), a widely used C library for DNS: made privileged programs ignore environment variables that could change how they resolve names, and added a flag to turn those variables off for any program.
 
-- **[TAGO](https://www.mytago.tech/)** — NFC digital business cards
-- **[NestNAS](https://github.com/Saransh-Jainbu/nestnas)** — open-source private cloud for any laptop
-- **[Campus Connect](https://studio--campusconnect-r6zar.us-central1.hosted.app/)** — AI-powered campus events &amp; clubs
-- **[UniTask](https://unitask-black.vercel.app/)** — student freelancing marketplace
-- **[GoodLoop](https://goodloop-pi.vercel.app)** — volunteering platform for local causes
-- **[Interactive Canvas](https://interactive-canvas-delta.vercel.app/)** — real-time collaborative whiteboard
+## NestNAS
 
-## ✦ Toolbox
+[**NestNAS**](https://github.com/Saransh-Jainbu/NestNAS) turns a laptop, old PC or Raspberry Pi into a private cloud: file manager, photo backup and search, a network drive and an Android app. The server is one Go binary with **no third-party Go modules**, so there is no database to run and no dependency tree to audit.
 
-<table>
-  <tr>
-    <td width="22%"><b>Cloud &amp; DevOps</b></td>
-    <td><img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker,kubernetes,nginx,githubactions,linux&theme=dark" height="40" alt="AWS, Google Cloud, Azure, Docker, Kubernetes, Nginx, GitHub Actions, Linux" /></td>
-  </tr>
-  <tr>
-    <td><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=ts,js,py,go,cpp,kotlin,bash&theme=dark" height="40" alt="TypeScript, JavaScript, Python, Go, C++, Kotlin, Bash" /></td>
-  </tr>
-  <tr>
-    <td><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,threejs&theme=dark" height="40" alt="React, Next.js, Vite, Tailwind CSS, Three.js" /></td>
-  </tr>
-  <tr>
-    <td><b>Backend &amp; Data</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,prisma,redis,mongodb,supabase,firebase,rabbitmq&theme=dark" height="40" alt="Node.js, Express, FastAPI, PostgreSQL, Prisma, Redis, MongoDB, Supabase, Firebase, RabbitMQ" /></td>
-  </tr>
-  <tr>
-    <td><b>AI</b></td>
-    <td><img src="https://skillicons.dev/icons?i=pytorch&theme=dark" height="40" alt="PyTorch" /> &nbsp;Gemini / Genkit · Vertex AI · Ollama · spaCy</td>
-  </tr>
-</table>
+[![Release](https://img.shields.io/github/v/release/Saransh-Jainbu/NestNAS)](https://github.com/Saransh-Jainbu/NestNAS/releases/latest) [![Downloads](https://img.shields.io/github/downloads/Saransh-Jainbu/NestNAS/total)](https://github.com/Saransh-Jainbu/NestNAS/releases) [![CI](https://github.com/Saransh-Jainbu/NestNAS/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Saransh-Jainbu/NestNAS/actions/workflows/ci.yml)
 
-## ✦ Activity
+The parts I'd point an engineer to:
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Saransh-Jainbu&background=0E0D0C&border=2A2622&stroke=2A2622&ring=F2A65A&fire=F2A65A&currStreakNum=EDE6DA&currStreakLabel=F2A65A&sideNums=EDE6DA&sideLabels=A39C90&dates=7F786E" width="560" alt="GitHub streak" />
-</p>
+- [**Encryption at rest**](https://github.com/Saransh-Jainbu/NestNAS/blob/main/internal/vault/vault.go): files are sealed in 64 KiB AES-256-GCM chunks, so large ones never have to fit in memory. Every file has its own derived key, and reordered or truncated data is detected.
+- [**HTTPS on a home network**](https://github.com/Saransh-Jainbu/NestNAS/blob/main/internal/tlsutil/tlsutil.go): a private certificate authority limited to local addresses, so a stolen key can't be used to impersonate a public website.
+- [**Trusted certificates without a public server**](https://github.com/Saransh-Jainbu/NestNAS/blob/main/internal/acme/acme.go): a Let's Encrypt client (RFC 8555) that uses the DNS-01 challenge and is tested against a fake ACME server.
+- [**Start on boot without admin rights**](https://github.com/Saransh-Jainbu/NestNAS/blob/main/internal/service/service.go): per-user services on systemd, launchd and Windows Task Scheduler.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Saransh-Jainbu&color=F2A65A&style=flat-square&label=profile+views" alt="Profile views" />
-</p>
+CI runs the unit tests and an end-to-end suite on Linux, Windows and macOS, with encryption both off and on. It is pre-1.0 and has not had an independent security audit.
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:F2A65A,45:3D2610,100:0E0D0C&height=80&section=footer&text=Got%20an%20idea%3F%20Let's%20deploy%20it.&fontColor=EDE6DA&fontSize=20&fontAlignY=50" alt="Got an idea? Let's deploy it." />
-</p>
+**Want to contribute?** NestNAS is part of Winter of Code Social and Winter of Code 2027. Start with a [good first issue](https://github.com/Saransh-Jainbu/NestNAS/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) and the [contributing guide](https://github.com/Saransh-Jainbu/NestNAS/blob/main/.github/CONTRIBUTING.md).
+
+## Other work
+
+- [**TAGO**](https://www.mytago.tech/): NFC business cards with a live profile editor. *Next.js, PostgreSQL, Prisma*
+- [**UniTask**](https://unitask-black.vercel.app/): a freelancing marketplace for students, with real-time chat and order tracking. *React, Node.js, PostgreSQL, Socket.IO*
+- [**Interactive Canvas**](https://github.com/Saransh-Jainbu/Interactive-Canvas): a shared whiteboard with live cursors and chat. *React, Supabase Realtime*
+- [**Dhwaniyog**](https://github.com/Saransh-Jainbu/Dhwaniyog): case management for speech-therapy clinics, where supervisors assign cases and review therapy plans. Built with a team. *React, Express, PostgreSQL*
+
+## Tech stack
+
+- **Languages:** Go, TypeScript, JavaScript, Python, C, Rust, Bash
+- **Backend:** Node.js, Express, FastAPI, REST, WebSockets, OAuth and JWT
+- **Frontend:** React, Next.js, Vite, Tailwind CSS
+- **Data:** PostgreSQL, Prisma, Redis, Supabase, Firebase
+- **Infrastructure:** Linux, Docker, Nginx, GitHub Actions, Proxmox VE, AWS, Google Cloud
+- **AI:** Gemini, Genkit, Ollama, pgvector
