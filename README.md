@@ -10,10 +10,11 @@ I'm a final-year computer science student at Bennett University, India, on excha
 
 - [**React**](https://github.com/react/react/pull/37009): stopped React DevTools from reconnecting in a loop, and burning CPU, on pages the browser was prerendering.
 - [**c-ares**](https://github.com/c-ares/c-ares/pull/1385), a widely used C library for DNS: made privileged programs ignore environment variables that could change how they resolve names, and added a flag to turn those variables off for any program.
+- **cBioPortal**, an open source platform for exploring cancer genomics data: fixed an [OncoPrinter crash](https://github.com/cBioPortal/cbioportal-frontend/pull/5891) on invalid mutation types, which now get a clear error with the line number, and restored the [missing styles in Quick Search](https://github.com/cBioPortal/cbioportal-frontend/pull/5887).
 
 ## NestNAS
 
-[**NestNAS**](https://github.com/Saransh-Jainbu/NestNAS) turns a laptop, old PC or Raspberry Pi into a private cloud: file manager, photo backup and search, a network drive and an Android app. The server is one Go binary with **no third-party Go modules**, so there is no database to run and no dependency tree to audit.
+[**NestNAS**](https://github.com/Saransh-Jainbu/NestNAS) turns a laptop, old PC or Raspberry Pi into a private cloud: file manager, photo backup and search, movie streaming, a network drive and an Android app. The server is one Go binary with **no third-party Go modules**, so there is no database to run and no dependency tree to audit.
 
 [![Release](https://img.shields.io/github/v/release/Saransh-Jainbu/NestNAS)](https://github.com/Saransh-Jainbu/NestNAS/releases/latest) [![Downloads](https://img.shields.io/github/downloads/Saransh-Jainbu/NestNAS/total)](https://github.com/Saransh-Jainbu/NestNAS/releases) [![CI](https://github.com/Saransh-Jainbu/NestNAS/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Saransh-Jainbu/NestNAS/actions/workflows/ci.yml)
 
@@ -26,7 +27,18 @@ The parts I'd point an engineer to:
 
 CI runs the unit tests and an end-to-end suite on Linux, Windows and macOS, with encryption both off and on. It is pre-1.0 and has not had an independent security audit.
 
-**Want to contribute?** NestNAS is part of Winter of Code Social and Winter of Code 2027. Start with a [good first issue](https://github.com/Saransh-Jainbu/NestNAS/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) and the [contributing guide](https://github.com/Saransh-Jainbu/NestNAS/blob/main/.github/CONTRIBUTING.md).
+**Want to contribute?** Nine other people have had pull requests merged so far. NestNAS is part of Winter of Code Social and Winter of Code 2027. Start with a [good first issue](https://github.com/Saransh-Jainbu/NestNAS/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) and the [contributing guide](https://github.com/Saransh-Jainbu/NestNAS/blob/main/.github/CONTRIBUTING.md).
+
+## ParaDrain
+
+[**ParaDrain**](https://github.com/Saransh-Jainbu/paradrain) is a parallel C++17 and OpenMP version of Drain, an algorithm that turns raw logs into message templates. Its output is byte-identical to the reference Python version on all 50.4 million lines of the Loghub-2.0 benchmark. Across 13 of the 14 datasets on a 20-thread laptop, it ran 117x faster than the Python version and 3.8x faster than our own serial C++ port. Written with Anousha Singh for a parallel programming course at NTU.
+
+## Go libraries I maintain
+
+Both continue popular packages whose original repositories are archived, and every bug fix has a test.
+
+- [**go-metrics**](https://github.com/Saransh-Jainbu/go-metrics): fixes a goroutine leak and several panics in `rcrowley/go-metrics`. One `replace` line in `go.mod` applies the fixes to every dependency that uses it.
+- [**structs**](https://github.com/Saransh-Jainbu/structs): converts Go structs to maps. Fixes crashes in `fatih/structs` and, in my benchmarks, runs `Map` about twice as fast.
 
 ## Other work
 
@@ -37,7 +49,7 @@ CI runs the unit tests and an end-to-end suite on Linux, Windows and macOS, with
 
 ## Tech stack
 
-- **Languages:** Go, TypeScript, JavaScript, Python, C, Rust, Bash
+- **Languages:** Go, TypeScript, JavaScript, Python, C, C++, Rust, Bash
 - **Backend:** Node.js, Express, FastAPI, REST, WebSockets, OAuth and JWT
 - **Frontend:** React, Next.js, Vite, Tailwind CSS
 - **Data:** PostgreSQL, Prisma, Redis, Supabase, Firebase
